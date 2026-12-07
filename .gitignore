@@ -1,0 +1,12 @@
+data/
+results/
+figures/
+paper/config/local.env
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+!docs/*.csv
+!examples/*.csv
+__pycache__/
+.DS_Store

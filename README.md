@@ -2,7 +2,7 @@
 
 Code and model for:
 
-> Ziv A, Thaler A, Lafontant D-E, Coffey CS, Brumm MC, Simuni T, Marek K, Mirelman A.
+> Ziv A, Thaler A, Mirelman A.
 > **Digitally Derived Mobility Measures Detect Progression in Prodromal Parkinson's: Clinical Trials Implications.**
 > Journal DOI: *to be added*.
 
@@ -38,7 +38,6 @@ The input has one row per recording with:
 - the 117 MobGap features listed in [docs/feature_columns.csv](docs/feature_columns.csv).
 
 Device recordings are processed with MobGap (MATLAB) to produce these features.
-*MobGap version and settings: TODO.*
 
 Other columns (IDs, visit labels) are copied to the output. The output adds
 `DPI` (0–100), `logit_score`, `pct_missing` and `flag_incomplete` (more than 20%
